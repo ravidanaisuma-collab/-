@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>แบบธรรมดา</title>
+<style>
+  :root{
+    --card-bg: rgba(255,255,255,0.95);
+    --accent: #e63946;
+    --muted: #444;
+    --radius: 18px;
+    --shadow: 0 12px 30px rgba(0,0,0,0.12);
+    --paper-pad: 28px;
+    --maxw: 760px;
+  }
+
+  body{
+    min-height:100vh;
+    margin:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background-color:#fff0f2;
+    background-image:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 24 24'><path fill='%23ffe6ea' d='M12 21s-6.716-4.736-9.071-7.09C-0.93 10.25 2.18 4 7.5 4 9.78 4 12 5.64 12 5.64S14.22 4 16.5 4C21.82 4 24.93 10.25 21.071 13.91 18.716 16.264 12 21 12 21z'/></svg>"),
+      linear-gradient(180deg,#fff7fa, #fff0f2 60%);
+    background-repeat: repeat;
+    background-size: 120px 120px;
+    font-family: "Sarabun", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial;
+    padding:40px;
+  }
+
+  .container{
+    width:100%;
+    max-width:var(--maxw);
+    background:var(--card-bg);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    overflow:hidden;
+    position:relative;
+    border: 1px solid rgba(230,20,60,0.06);
+  }
+
+  header.card-header{
+    padding:22px var(--paper-pad);
+    display:flex;
+    align-items:center;
+    gap:14px;
+    background: linear-gradient(90deg, rgba(230,20,60,0.06), rgba(230,20,60,0.02));
+  }
+  .heart-mark{
+    width:54px;
+    height:54px;
+    border-radius:12px;
+    display:grid;
+    place-items:center;
+    background: linear-gradient(180deg,#ff6b81,#e63946);
+    color:#fff;
+    font-weight:800;
+    font-size:20px;
+    box-shadow: 0 6px 18px rgba(230,20,60,0.18);
+  }
+  .title{
+    font-size:18px;
+    color:var(--muted);
+    font-weight:700;
+    line-height:1;
+  }
+  .subtitle{
+    font-size:13px;
+    color:#6b6b6b;
+  }
+
+  .card-body{
+    padding:26px var(--paper-pad);
+  }
+
+  .letter{
+    background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.95));
+    border-radius:12px;
+    padding:20px;
+    border:1px solid rgba(0,0,0,0.03);
+    color: #222;
+    line-height:1.7;
+    font-size:16px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.04);
+  }
+
+  .letter p { margin:0 0 14px 0; }
+  .letter .greeting { font-weight:700; font-size:18px; margin-bottom:8px; color:#2b2b2b; }
+  .letter .closing { margin-top:16px; font-weight:700; color:var(--accent); }
+
+  .meta{
+    margin-top:10px;
+    font-size:13px;
+    color:#666;
+  }
+
+  .actions{
+    display:flex;
+    gap:10px;
+    padding:18px var(--paper-pad) 26px;
+    justify-content:flex-end;
+  }
+  .btn{
+    border:0;
+    padding:10px 14px;
+    border-radius:10px;
+    font-weight:700;
+    cursor:pointer;
+    background:#222;
+    color:#fff;
+  }
+  .btn.secondary{
+    background:transparent;
+    border:1px solid rgba(0,0,0,0.08);
+    color:#222;
+  }
+
+  @media (max-width:520px){
+    .letter{ font-size:15px }
+    .heart-mark{ width:46px;height:46px;font-size:18px }
+  }
+  @media print{
+    body{ background:none; padding:0 }
+    .container{ box-shadow:none; border:none; max-width:100%; }
+    .actions{ display:none }
+  }
+</style>
+</head>
+<body>
+  <div class="container" role="main" aria-label="จดหมายบอกรัก">
+    <header class="card-header">
+      <div class="heart-mark" aria-hidden="true">❤</div>
+      <div>
+        <div class="title">ดีจ้าจุ้บๆ</div>
+        <div class="subtitle">คนไรน่ารักจุง</div>
+      </div>
+    </header>
+
+    <section class="card-body">
+      <article class="letter" id="letterContent">
+        <div class="greeting">สาหร่าย so cute</div>
+
+        <p>อยากติดแกลม แต่ดันติดเธอ ติดตามก็พอ อย่ามาติดต่อเลยเดี๋ยวจะติดใจ</p>
+
+        <p>ใครที่บอกไม่เคยเจอรักดีๆ แนะนำให้มาเจอเราก่อน จะคิดมุกได้ ต้องคิดถึงเธอก่อน</p>
+
+        <p>คิดตี้อ่ะเป็นแมว คิดถึงอีกแล้วอ่ะเป็นเธอ โจ๊กพิเศษใส่ไข่ แต่เธอคนพิเศษ เราใส่ใจ :3</p>
+
+        <p class="closing">จากน้องแตมEiEi <br>JUBJUB</p>
+
+      </article>
+    </section>
+    </div>
+  </div>
+
+<script>
+  document.getElementById('printBtn').addEventListener('click', ()=>{
+    window.print();
+  });
+
+</script>
+</body>
+</html>
